@@ -1,0 +1,427 @@
+{
+  "ticket": {
+    "id": 1,
+    "reference": "SF-536723A93B",
+    "customer_name": "Priya Shah",
+    "customer_email": "priya.shah@example.com",
+    "customer_type": "standard",
+    "subject": "Charged twice for my order",
+    "description": "I was charged twice for order ORD-10482. This is unacceptable and I want a refund of the extra $59.99 immediately.",
+    "channel": "email",
+    "external_id": "seed-0",
+    "status": "open",
+    "category": "billing",
+    "priority": "urgent",
+    "urgency": "high",
+    "sentiment": "negative",
+    "team": "escalations",
+    "assignee_id": null,
+    "needs_human": true,
+    "escalated": true,
+    "team_locked": false,
+    "priority_locked": false,
+    "category_locked": false,
+    "created_at": "2026-12-03T13:15:20.707925+00:00",
+    "updated_at": "2026-12-03T13:15:20.716765+00:00",
+    "first_response_at": null,
+    "resolved_at": null,
+    "closed_at": null,
+    "status_label": "Open",
+    "messages": [
+      {
+        "id": 1,
+        "ticket_id": 1,
+        "author_type": "customer",
+        "author_name": "Priya Shah",
+        "body": "I was charged twice for order ORD-10482. This is unacceptable and I want a refund of the extra $59.99 immediately.",
+        "delivery": null,
+        "created_at": "2026-12-03T13:15:20.708131+00:00"
+      }
+    ],
+    "analysis": {
+      "id": 1,
+      "ticket_id": 1,
+      "provider": "mock-deterministic",
+      "result": {
+        "category": {
+          "value": "billing",
+          "confidence": 0.9,
+          "reasons": [
+            "Matched billing terms: charged, refund."
+          ]
+        },
+        "urgency": {
+          "value": "high",
+          "score": 5.0,
+          "confidence": 0.8,
+          "reasons": [
+            "Urgency wording: immediately, charged twice."
+          ]
+        },
+        "priority": {
+          "value": "urgent",
+          "confidence": 0.8,
+          "reasons": [
+            "Urgency is high.",
+            "Raised one level for negative sentiment."
+          ]
+        },
+        "sentiment": {
+          "value": "negative",
+          "score": -3,
+          "confidence": 0.79,
+          "reasons": [
+            "Negative wording: unacceptable."
+          ]
+        },
+        "intents": [
+          {
+            "intent": "refund_request",
+            "confidence": 0.85,
+            "reason": "Phrase 'refund'."
+          },
+          {
+            "intent": "complaint",
+            "confidence": 0.85,
+            "reason": "Phrase 'unacceptable'."
+          }
+        ],
+        "entities": {
+          "order_ids": [
+            "ORD-10482"
+          ],
+          "products": [],
+          "skus": [],
+          "tracking_numbers": [],
+          "invoice_ids": [],
+          "amounts": [
+            "$59.99"
+          ],
+          "dates": []
+        },
+        "flags": {
+          "refund": true,
+          "cancellation": false,
+          "complaint": true,
+          "escalation": false
+        },
+        "risks": [],
+        "summary": "Billing: Charged twice for my order. I was charged twice for order ORD-10482. (Orders: ORD-10482)",
+        "needs_human": true,
+        "human_reasons": [
+          "Refund decisions need a person."
+        ]
+      },
+      "created_at": "2026-12-03T13:15:20.716416+00:00"
+    }
+  },
+  "suggestion": {
+    "id": 1,
+    "ticket_id": 1,
+    "provider": "mock-deterministic",
+    "generated_body": "Hi Priya,\n\nThank you for contacting us about \"Charged twice for my order\".\nI'm sorry for the frustration this has caused.\nI understand you are asking about a refund. A member of our team will review the request before any decision is made.\nI have noted the order reference(s): ORD-10482.\n\nFrom our help article \"Duplicate or unexpected charges\":\n> If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.\n\nKind regards,\nThe Support Team",
+    "edited_body": null,
+    "sources": [
+      {
+        "article_id": 1,
+        "title": "Duplicate or unexpected charges",
+        "category": "billing",
+        "score": 10.728,
+        "matched_terms": [
+          "charg",
+          "order",
+          "refund",
+          "twic"
+        ],
+        "excerpt": "If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.",
+        "source": "knowledge_base"
+      }
+    ],
+    "warnings": [],
+    "status": "draft",
+    "last_message_id": 1,
+    "edited_by": null,
+    "created_at": "2026-12-03T13:15:20.736987+00:00",
+    "updated_at": "2026-12-03T13:15:20.736987+00:00",
+    "body": "Hi Priya,\n\nThank you for contacting us about \"Charged twice for my order\".\nI'm sorry for the frustration this has caused.\nI understand you are asking about a refund. A member of our team will review the request before any decision is made.\nI have noted the order reference(s): ORD-10482.\n\nFrom our help article \"Duplicate or unexpected charges\":\n> If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.\n\nKind regards,\nThe Support Team",
+    "ai_generated": true,
+    "auto_send": false
+  },
+  "approval": {
+    "id": 4,
+    "ticket_id": 1,
+    "kind": "send_reply",
+    "status": "pending",
+    "payload": {
+      "body": "Hi Priya,\n\nThank you for contacting us about \"Charged twice for my order\".\nI'm sorry for the frustration this has caused.\nI understand you are asking about a refund. A member of our team will review the request before any decision is made.\nI have noted the order reference(s): ORD-10482.\n\nFrom our help article \"Duplicate or unexpected charges\":\n> If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.\n\nKind regards,\nThe Support Team"
+    },
+    "original_payload": {
+      "body": "Hi Priya,\n\nThank you for contacting us about \"Charged twice for my order\".\nI'm sorry for the frustration this has caused.\nI understand you are asking about a refund. A member of our team will review the request before any decision is made.\nI have noted the order reference(s): ORD-10482.\n\nFrom our help article \"Duplicate or unexpected charges\":\n> If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.\n\nKind regards,\nThe Support Team"
+    },
+    "suggestion_id": 1,
+    "requested_by": "alex@supportflow.example",
+    "requested_at": "2026-12-03T13:15:20.737301+00:00",
+    "modified_by": null,
+    "decided_by": null,
+    "decided_at": null,
+    "decision_note": null,
+    "executed_by": null,
+    "executed_at": null
+  },
+  "knowledge_hit": {
+    "article_id": 1,
+    "title": "Duplicate or unexpected charges",
+    "category": "billing",
+    "score": 10.728,
+    "matched_terms": [
+      "charg",
+      "order",
+      "refund",
+      "twic"
+    ],
+    "excerpt": "If you were charged twice, one of the entries is often a temporary authorisation that your bank releases within 3 to 5 business days. If both charges have settled, send us the order number and the last four digits of the card.",
+    "source": "knowledge_base"
+  },
+  "related": [
+    {
+      "ticket_id": 10,
+      "reference": "SF-E8ADD9CFBD",
+      "subject": "Double charge on order ORD-10482",
+      "status": "open",
+      "relation": "likely_duplicate",
+      "similarity": 0.78,
+      "reasons": [
+        "Text similarity 0.78.",
+        "Same customer.",
+        "Shared order: ORD-10482."
+      ]
+    }
+  ],
+  "audit_entry": {
+    "id": 101,
+    "created_at": "2026-12-03T13:15:20.737370+00:00",
+    "actor": "alex@supportflow.example",
+    "actor_type": "agent",
+    "action": "approval.requested",
+    "entity_type": "approval",
+    "entity_id": 4,
+    "ticket_id": 1,
+    "details": {
+      "kind": "send_reply"
+    }
+  },
+  "analytics": {
+    "volume": {
+      "total": 10,
+      "active": 10,
+      "by_day": {
+        "2026-12-03": 10
+      },
+      "by_channel": {
+        "email": 3,
+        "web": 4,
+        "chat": 2,
+        "phone": 1
+      }
+    },
+    "category": {
+      "billing": 3,
+      "technical": 2,
+      "account": 2,
+      "shipping": 1,
+      "returns": 2,
+      "general": 0
+    },
+    "priority": {
+      "low": 0,
+      "medium": 7,
+      "high": 0,
+      "urgent": 3
+    },
+    "status": {
+      "open": 10,
+      "in_progress": 0,
+      "waiting_for_customer": 0,
+      "resolved": 0,
+      "closed": 0
+    },
+    "sentiment": {
+      "negative": 1,
+      "neutral": 8,
+      "positive": 1
+    },
+    "resolution_time": {
+      "count": 0,
+      "average_hours": null,
+      "median_hours": null,
+      "min_hours": null,
+      "max_hours": null
+    },
+    "first_response_time": {
+      "count": 0,
+      "average_hours": null,
+      "median_hours": null,
+      "min_hours": null,
+      "max_hours": null
+    },
+    "workload": {
+      "teams": {
+        "escalations": 3,
+        "logistics": 1,
+        "accounts": 1,
+        "returns": 2,
+        "billing": 2,
+        "technical": 1
+      },
+      "agents": [
+        {
+          "agent_id": 1,
+          "name": "Ada Admin",
+          "team": "general_support",
+          "active_tickets": 0
+        },
+        {
+          "agent_id": 2,
+          "name": "Sam Supervisor",
+          "team": "escalations",
+          "active_tickets": 0
+        },
+        {
+          "agent_id": 3,
+          "name": "Alex Agent",
+          "team": "billing",
+          "active_tickets": 0
+        }
+      ],
+      "unassigned_to_agent": 10
+    },
+    "automation": {
+      "rules_fired": {
+        "Escalate urgent tickets": 3,
+        "Escalate negative high-priority tickets": 1,
+        "Review negative sentiment": 1,
+        "Refund needs approval": 2,
+        "Route billing": 3,
+        "Route shipping": 1,
+        "Route account": 2,
+        "Escalation requested": 1,
+        "Enterprise customers first": 1,
+        "Route technical": 2,
+        "Route returns": 2,
+        "Cancellation needs approval": 1
+      },
+      "actions": {
+        "ticket.analysed": 10,
+        "rule.fired": 20,
+        "routing.team_assigned": 10,
+        "routing.priority_set": 10,
+        "escalation.raised": 3,
+        "routing.human_required": 5,
+        "approval.requested": 3,
+        "ticket.possible_duplicate": 1
+      },
+      "escalated_tickets": 3,
+      "needs_human": 5
+    },
+    "approvals": {
+      "pending": 4,
+      "approved": 0,
+      "rejected": 0,
+      "executing": 0,
+      "executed": 0,
+      "failed": 0,
+      "superseded": 0
+    },
+    "suggestions": {
+      "total": 1,
+      "edited": 0,
+      "sent": 0
+    }
+  },
+  "ticket_list": {
+    "items": [
+      {
+        "id": 10,
+        "reference": "SF-E8ADD9CFBD",
+        "customer_name": "Priya Shah",
+        "customer_email": "priya.shah@example.com",
+        "customer_type": "standard",
+        "subject": "Double charge on order ORD-10482",
+        "description": "I was charged twice for order ORD-10482 and want a refund.",
+        "channel": "web",
+        "external_id": "seed-9",
+        "status": "open",
+        "category": "billing",
+        "priority": "medium",
+        "urgency": "medium",
+        "sentiment": "neutral",
+        "team": "billing",
+        "assignee_id": null,
+        "needs_human": true,
+        "escalated": false,
+        "team_locked": false,
+        "priority_locked": false,
+        "category_locked": false,
+        "created_at": "2026-12-03T13:15:20.732948+00:00",
+        "updated_at": "2026-12-03T13:15:20.733934+00:00",
+        "first_response_at": null,
+        "resolved_at": null,
+        "closed_at": null
+      }
+    ],
+    "total": 10,
+    "limit": 1,
+    "offset": 0
+  },
+  "rules_preview": {
+    "team": "escalations",
+    "priority": "urgent",
+    "escalate": true,
+    "require_human": true,
+    "proposals": [
+      {
+        "kind": "refund",
+        "rule_id": 5
+      }
+    ],
+    "fired": [
+      {
+        "rule_id": 1,
+        "name": "Escalate urgent tickets",
+        "applied": [
+          "assign_team=escalations",
+          "escalate",
+          "require_human"
+        ]
+      },
+      {
+        "rule_id": 2,
+        "name": "Escalate negative high-priority tickets",
+        "applied": [
+          "escalate",
+          "require_human"
+        ]
+      },
+      {
+        "rule_id": 3,
+        "name": "Review negative sentiment",
+        "applied": [
+          "require_human"
+        ]
+      },
+      {
+        "rule_id": 5,
+        "name": "Refund needs approval",
+        "applied": [
+          "require_human",
+          "propose_approval=refund"
+        ]
+      },
+      {
+        "rule_id": 9,
+        "name": "Route billing",
+        "applied": []
+      }
+    ]
+  }
+}

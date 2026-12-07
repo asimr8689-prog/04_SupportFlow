@@ -1,0 +1,82 @@
+[
+  {
+    "customer_name": "Priya Shah",
+    "customer_email": "priya.shah@example.com",
+    "subject": "Charged twice for my order",
+    "description": "I was charged twice for order ORD-10482. This is unacceptable and I want a refund of the extra $59.99 immediately.",
+    "channel": "email",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Marco Rossi",
+    "customer_email": "marco.rossi@example.com",
+    "subject": "Where is my package?",
+    "description": "Where is my package for order ORD-20991? The tracking number TRK88231XA has not updated since 2026-11-24.",
+    "channel": "web",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Lena Fischer",
+    "customer_email": "lena.fischer@example.com",
+    "subject": "Cannot log in to my account",
+    "description": "I am locked out of my account and the password reset email never arrives. Can you help?",
+    "channel": "chat",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Northwind Ops",
+    "customer_email": "ops@northwind.example",
+    "subject": "CloudSync outage, production is down",
+    "description": "CloudSync shows a server error for our whole team and production is down. We need help urgently, please escalate to a manager.",
+    "channel": "phone",
+    "customer_type": "enterprise"
+  },
+  {
+    "customer_name": "Tom Baker",
+    "customer_email": "tom.baker@example.com",
+    "subject": "Damaged AirSensor arrived",
+    "description": "My AirSensor arrived damaged, order ORD-30017. I would like a replacement please.",
+    "channel": "web",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Aiko Tanaka",
+    "customer_email": "aiko.tanaka@example.com",
+    "subject": "Cancel my Premium Plan",
+    "description": "Please cancel my Premium Plan subscription at the end of this month.",
+    "channel": "email",
+    "customer_type": "premium"
+  },
+  {
+    "customer_name": "Sofia Alvarez",
+    "customer_email": "sofia.alvarez@example.com",
+    "subject": "Great service",
+    "description": "Just wanted to say thank you, the replacement was excellent and your team was very helpful.",
+    "channel": "chat",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Daniel Okafor",
+    "customer_email": "daniel.okafor@example.com",
+    "subject": "SmartHub keeps disconnecting",
+    "description": "My SmartHub is not working properly, it disconnects every hour after the last firmware update.",
+    "channel": "web",
+    "customer_type": "premium"
+  },
+  {
+    "customer_name": "Grace Liu",
+    "customer_email": "grace.liu@example.com",
+    "subject": "Someone hacked my account",
+    "description": "I think my account was hacked, there is an unauthorized order ORD-44120 that I did not place.",
+    "channel": "email",
+    "customer_type": "standard"
+  },
+  {
+    "customer_name": "Priya Shah",
+    "customer_email": "priya.shah@example.com",
+    "subject": "Double charge on order ORD-10482",
+    "description": "I was charged twice for order ORD-10482 and want a refund.",
+    "channel": "web",
+    "customer_type": "standard"
+  }
+]
